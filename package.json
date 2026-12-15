@@ -1,0 +1,20 @@
+{
+  "name": "ebv-vr360-api",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Emerald Bao Vinh VR360: API backend (show/hide of the plan polygons, MySQL). API only - the tour and /admin are a separate static frontend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check-db": "node server.js --check-db",
+    "deploy-info": "node server.js --deploy-info",
+    "sync-polygons": "node tools/sync-polygons.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5"
+  }
+}

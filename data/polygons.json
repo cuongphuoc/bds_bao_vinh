@@ -1,0 +1,1098 @@
+{
+ "source": "config.js",
+ "generated": "2026-12-14T03:17:42.588Z",
+ "polygons": [
+  {
+   "id": "hs_lk05_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_09",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_10",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_11",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_12",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_13",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_16",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_17",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_18",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_19",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_20",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_21",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_22",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk06_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk06_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk06_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk06_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk06_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk06_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk07_01",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_02",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_03",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_04",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_05",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_07",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_08",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_09",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_11",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_12",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_13",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_14",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_15",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_17",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_18",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_19",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk05_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_14",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_15",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk05_23",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk06_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk06_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk06_09",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk06_10",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk07_06",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_10",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_16",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk07_20",
+   "hidden": false
+  },
+  {
+   "id": "hs_lk01_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk01_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk01_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk01_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk01_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk01_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk01_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk01_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk01_09",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk01_10",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk01_11",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk01_12",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk01_13",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_09",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_10",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_11",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_12",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk02_13",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_09",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_10",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_11",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_12",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_13",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_14",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_15",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_16",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_17",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_18",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_19",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk03_20",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_09",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_10",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_11",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_12",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_13",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_14",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_15",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_16",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_17",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_18",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_19",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk04_20",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_09",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_10",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_11",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_12",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_13",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_14",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_15",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_16",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_17",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_18",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_19",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_20",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_21",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_22",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_23",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk11_24",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_09",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_10",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_11",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_12",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_13",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt01_14",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_09",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_10",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_11",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_12",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_13",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_14",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_15",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_16",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_17",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt02_18",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt03_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt03_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt03_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt03_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt03_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt03_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt03_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt03_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt04_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt04_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt04_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt04_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt04_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt04_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_bt04_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk08_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk08_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk08_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk08_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk08_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk08_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk08_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk08_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk08_09",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk08_10",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_09",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_10",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_11",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_12",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_13",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_14",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_15",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_16",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_17",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_18",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_19",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_20",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_21",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_22",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_23",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_24",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_25",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk09_26",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_08",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_09",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_10",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_11",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_12",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_13",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_14",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_15",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_16",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_17",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_18",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_19",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_20",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_21",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_22",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_23",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_24",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_25",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_26",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_27",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_28",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_29",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_30",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_31",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_32",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_33",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk10_34",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk13_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk13_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk13_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk13_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk13_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk14_01",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk14_02",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk14_03",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk14_04",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk14_05",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk14_06",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk14_07",
+   "hidden": true
+  },
+  {
+   "id": "hs_lk14_08",
+   "hidden": true
+  }
+ ]
+}

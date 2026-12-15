@@ -1,0 +1,12 @@
+# secrets: never commit (DB password, admin password, session secret)
+.env
+.env.*
+!.env.example
+
+# dependencies / builds
+node_modules/
+*.zip
+
+# logs
+*.log
+npm-debug.log*

@@ -1,0 +1,6 @@
+# Emerald Bao Vinh VR360 - Apache: copy into the tour folder as .htaccess.
+# Forwards <tour folder>/api/ to the Node backend. Needs mod_rewrite, mod_proxy and mod_proxy_http enabled
+# (mod_proxy adds X-Forwarded-Host, which the backend uses to recognise the tour's own domain).
+# Replace 3423 with the backend PORT (.env or what the hosting gives).
+RewriteEngine On
+RewriteRule ^api/(.*)$ http://127.0.0.1:3423/api/$1 [P,L,QSA]

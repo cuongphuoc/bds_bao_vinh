@@ -62,11 +62,16 @@ const ALLOW_LOCAL = process.env.ALLOW_LOCAL_ORIGINS !== '0';
 if (ADMIN_PASSWORD.length < 8) throw new Error('ADMIN_PASSWORD (>= 8 chars) is missing in .env');
 if (SESSION_SECRET.length < 32) throw new Error('SESSION_SECRET (>= 32 chars) is missing in .env');
 
-// ---------------------------------------------------------------- database (MySQL over SSL)
-const ssl = { rejectUnauthorized: true };
+// ---------------------------------------------------------------- database (MySQL over SSL, unless DB_SSL=0)
+// DB_SSL=0: plain connection, only for a database on a private network (e.g. Railway: mysql.railway.internal)
+const DB_SSL = !/^(0|false|off|no)$/i.test(String(process.env.DB_SSL || '').trim());
 const caFile = path.resolve(HERE, process.env.DB_SSL_CA || 'ca.pem');
-if (fs.existsSync(caFile)) ssl.ca = fs.readFileSync(caFile);
-if (process.env.DB_SSL_SERVERNAME) ssl.servername = process.env.DB_SSL_SERVERNAME;
+let ssl;   // undefined = no SSL
+if (DB_SSL) {
+  ssl = { rejectUnauthorized: true };
+  if (fs.existsSync(caFile)) ssl.ca = fs.readFileSync(caFile);
+  if (process.env.DB_SSL_SERVERNAME) ssl.servername = process.env.DB_SSL_SERVERNAME;
+}
 const pool = mysql.createPool({
   host: process.env.DB_HOST,
   port: Number(process.env.DB_PORT || 3306),
@@ -420,7 +425,9 @@ function printConfig() {
   row('HOST', HOST || 'mọi địa chỉ của máy (0.0.0.0)');
   row('PUBLIC_URL', PUBLIC_URL || '(chưa đặt - chỉ dùng để in log)');
   row('CSDL', `${process.env.DB_USER}@${process.env.DB_HOST}:${process.env.DB_PORT || 3306} / ${process.env.DB_NAME}`);
-  row('DB_SSL_CA', `${path.relative(HERE, caFile) || caFile} (${fs.existsSync(caFile) ? 'có file' : 'KHÔNG THẤY FILE'})`);
+  row('DB_SSL', DB_SSL
+    ? `bật, CA ${path.relative(HERE, caFile) || caFile} (${fs.existsSync(caFile) ? 'có file' : 'KHÔNG THẤY FILE'})`
+    : 'TẮT (DB_SSL=0: chỉ dùng khi CSDL ở mạng nội bộ)');
   row('DB_PASSWORD', isSet(process.env.DB_PASSWORD));
   row('ADMIN_PASSWORD', isSet(ADMIN_PASSWORD));
   row('SESSION_SECRET', isSet(SESSION_SECRET));

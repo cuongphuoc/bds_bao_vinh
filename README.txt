@@ -54,6 +54,14 @@ Truong hop backend o ten mien RIENG (vd https://api.tenmien.vn):
    - backend .env: ALLOWED_ORIGINS=https://<ten mien cua tour>
    - backend phai co HTTPS neu tour chay HTTPS.
 
+Truong hop backend chay tren Railway (deploy tu GitHub) + MySQL cua Railway:
+   - Variables cua service backend (khong dung .env; ${{MySQL...}} do Railway tu dien):
+       DB_HOST=${{MySQL.MYSQLHOST}}      DB_PORT=${{MySQL.MYSQLPORT}}
+       DB_USER=${{MySQL.MYSQLUSER}}      DB_PASSWORD=${{MySQL.MYSQLPASSWORD}}
+       DB_NAME=${{MySQL.MYSQLDATABASE}}  DB_SSL=0   (mang noi bo cua Railway, khong can SSL)
+       ADMIN_PASSWORD, SESSION_SECRET, ALLOWED_ORIGINS=*
+   - frontend: api-config.js -> API_URL = 'https://<ten>.up.railway.app/'
+
 
 C. KHI DANH SACH CAN TRONG TOUR THAY DOI
 ----------------------------------------

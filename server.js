@@ -64,12 +64,15 @@ if (SESSION_SECRET.length < 32) throw new Error('SESSION_SECRET (>= 32 chars) is
 
 // ---------------------------------------------------------------- database (MySQL over SSL, unless DB_SSL=0)
 // DB_SSL=0: plain connection, only for a database on a private network (e.g. Railway: mysql.railway.internal)
-const DB_SSL = !/^(0|false|off|no)$/i.test(String(process.env.DB_SSL || '').trim());
+// DB_SSL=no-verify: encrypted, certificate not checked (a server with a self-signed certificate, e.g. Railway's public proxy)
+const DB_SSL_MODE = String(process.env.DB_SSL || '').trim().toLowerCase();
+const DB_SSL = !/^(0|false|off|no)$/.test(DB_SSL_MODE);
+const DB_SSL_VERIFY = DB_SSL_MODE !== 'no-verify';
 const caFile = path.resolve(HERE, process.env.DB_SSL_CA || 'ca.pem');
 let ssl;   // undefined = no SSL
 if (DB_SSL) {
-  ssl = { rejectUnauthorized: true };
-  if (fs.existsSync(caFile)) ssl.ca = fs.readFileSync(caFile);
+  ssl = { rejectUnauthorized: DB_SSL_VERIFY };
+  if (DB_SSL_VERIFY && fs.existsSync(caFile)) ssl.ca = fs.readFileSync(caFile);
   if (process.env.DB_SSL_SERVERNAME) ssl.servername = process.env.DB_SSL_SERVERNAME;
 }
 const pool = mysql.createPool({
@@ -425,9 +428,9 @@ function printConfig() {
   row('HOST', HOST || 'mọi địa chỉ của máy (0.0.0.0)');
   row('PUBLIC_URL', PUBLIC_URL || '(chưa đặt - chỉ dùng để in log)');
   row('CSDL', `${process.env.DB_USER}@${process.env.DB_HOST}:${process.env.DB_PORT || 3306} / ${process.env.DB_NAME}`);
-  row('DB_SSL', DB_SSL
-    ? `bật, CA ${path.relative(HERE, caFile) || caFile} (${fs.existsSync(caFile) ? 'có file' : 'KHÔNG THẤY FILE'})`
-    : 'TẮT (DB_SSL=0: chỉ dùng khi CSDL ở mạng nội bộ)');
+  row('DB_SSL', !DB_SSL ? 'TẮT (DB_SSL=0: chỉ dùng khi CSDL ở mạng nội bộ)'
+    : !DB_SSL_VERIFY ? 'bật, KHÔNG kiểm tra chứng chỉ (DB_SSL=no-verify)'
+    : `bật, CA ${path.relative(HERE, caFile) || caFile} (${fs.existsSync(caFile) ? 'có file' : 'KHÔNG THẤY FILE'})`);
   row('DB_PASSWORD', isSet(process.env.DB_PASSWORD));
   row('ADMIN_PASSWORD', isSet(ADMIN_PASSWORD));
   row('SESSION_SECRET', isSet(SESSION_SECRET));
